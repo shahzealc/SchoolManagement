@@ -1,6 +1,6 @@
 const { Resend } = require('resend');
 
-const resend = new Resend('re_CWRXuZ3y_NgaUr7tu3soyiqvLoJpEcs7c'); 
+const resend = new Resend(process.env.RESEND_API_KEY); 
 
 async function testEmail() {
   try {
